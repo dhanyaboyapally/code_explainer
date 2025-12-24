@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeBreakdown - Line by Line Analysis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔍 CodeBreakdown</h1>
+            <p>// Dissect your code line by line - C, C++, Python ✨</p>
+        </header>
+
+        <div class="main-content">
+            <div class="input-section">
+                <div class="controls">
+                    <label for="language-select">Language:</label>
+                    <select id="language-select">
+                        <option value="auto">Auto-detect</option>
+                        <option value="python">Python</option>
+                        <option value="cpp">C++</option>
+                        <option value="c">C</option>
+                    </select>
+                    <button id="explain-btn">Analyze</button>
+                    <button id="clear-btn">Reset</button>
+                </div>
+                
+                <textarea 
+                    id="code-input" 
+                    placeholder="// Paste your code here...
+
+/* Example Python */
+def fibonacci(n):
+    if n <= 1:
+        return n
+    return fibonacci(n-1) + fibonacci(n-2)
+
+print(fibonacci(10))
+
+/* Example C++ */
+#include <iostream>
+using namespace std;
+
+int main() {
+    cout << 'Hello, World!' << endl;
+    return 0;
+}
+
+/* Example C */
+#include <stdio.h>
+
+int main() {
+    printf('Hello, World!\n');
+    return 0;
+}"
+                ></textarea>
+            </div>
+
+            <div class="output-section">
+                <div class="output-header">
+                    <h3>📋 analysis_output</h3>
+                    <span id="detected-language"></span>
+                </div>
+                <div id="explanation-output">
+                    <div class="placeholder">
+                        <p>// Enter your code and hit ANALYZE to see detailed analysis 🚀</p>
+                        <div class="features">
+                            <h4>✨ features:</h4>
+                            <ul>
+                                <li>🤖 Auto language detection</li>
+                                <li>📝 Line-by-line breakdown</li>
+                                <li>🔍 Variable & function tracking</li>
+                                <li>🎯 Control structure analysis</li>
+                                <li>📚 Library/import detection</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>CodeBreakdown v1.0 - Built with 💜 for developers</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
